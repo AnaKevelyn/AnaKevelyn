@@ -17,13 +17,15 @@
 </p>
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaKevelyn&theme=radical&langs_count=3" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
+  <img valign="top" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaKevelyn&theme=radical&langs_count=3" />
+  <img valign="top" height="195" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
 </div>
 
+<br/>
+
 <div align="center">
-  <a href="https://github.com/AnaKevelyn/iot-weather-station" width="100%"><img height="163" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=iot-weather-station&theme=radical" /></a>
-  <a href="https://github.com/AnaKevelyn/practice_structure_repetition"><img height="163" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=practice_structure_repetition&theme=radical" /></a>
+  <a href="https://github.com/AnaKevelyn/iot-weather-station"><img valign="top" height="125" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=iot-weather-station&theme=radical" /></a>
+  <a href="https://github.com/AnaKevelyn/practice_structure_repetition"><img valign="top" height="125" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=practice_structure_repetition&theme=radical" /></a>
 </div>
 
 <br/>
