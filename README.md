@@ -25,8 +25,8 @@
   <a href="https://github.com/AnaKevelyn/Site-do-projeto-meninas-na-Ciencia-IFB">
     <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=Site-do-projeto-meninas-na-Ciencia-IFB&theme=radical" />
   </a>
-  <a href="https://github.com/AnaKevelyn/iot-weather-station">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=iot-weather-station&theme=radical" />
+  <a href="https://github.com/AnaKevelyn/practice_structure_repetition">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=practice_structure_repetition&theme=radical" />
   </a>
 </div>
 
