@@ -16,6 +16,20 @@
   Feel free to connect with me via my social networks if you'd like to chat about science, technology, entrepreneurship, TV series, movies, or music.
 </p>
 
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaKevelyn&layout=compact&theme=radical&langs_count=3" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/AnaKevelyn/Site-do-projeto-meninas-na-Ciencia-IFB">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=Site-do-projeto-meninas-na-Ciencia-IFB&theme=radical" />
+  </a>
+  <a href="https://github.com/AnaKevelyn/iot-weather-station">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=iot-weather-station&theme=radical" />
+  </a>
+</div>
+
 <p align="center">
   <a href="https://github.com/AnaKevelyn" target="_blank">
     <img src="https://img.shields.io/github/followers/AnaKevelyn?color=%23000&label=AnaKevelyn&logo=github&logoColor=%23000&style=for-the-badge">
