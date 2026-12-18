@@ -17,8 +17,8 @@
 </p>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaKevelyn&layout=compact&theme=radical&langs_count=3" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaKevelyn&layout=compact&theme=radical&langs_count=3" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
 </div>
 
 <div align="center">
