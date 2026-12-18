@@ -18,27 +18,24 @@
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnaKevelyn&layout=compact&theme=radical&langs_count=3" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=AnaKevelyn&show_icons=true&theme=radical" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/AnaKevelyn/iot-weather-station">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=iot-weather-station&theme=radical" />
+  <a href="https://github.com/AnaKevelyn/iot-weather-station" width="100%">
+    <img height="163" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=iot-weather-station&theme=radical" />
   </a>
   <a href="https://github.com/AnaKevelyn/practice_structure_repetition">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=practice_structure_repetition&theme=radical" />
+    <img height="163" src="https://github-readme-stats.vercel.app/api/pin/?username=AnaKevelyn&repo=practice_structure_repetition&theme=radical" />
   </a>
 </div>
+
+<br/>
 
 <p align="center">
-  <a href="https://github.com/AnaKevelyn" target="_blank">
-    <img src="https://img.shields.io/github/followers/AnaKevelyn?color=%23000&label=AnaKevelyn&logo=github&logoColor=%23000&style=for-the-badge">
-  </a>
-
-  <a href="mailto:anakevelyn432@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-anakevelyn432@gmail.com-c14438?&style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:anakevelyn432@gmail.com">
-  </a>
-</div>
+  <a href="https://github.com/AnaKevelyn" target="_blank"><img src="https://img.shields.io/github/followers/AnaKevelyn?color=%23000&label=AnaKevelyn&logo=github&logoColor=%23000&style=for-the-badge"></a>
+  <a href="mailto:anakevelyn432@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-anakevelyn432@gmail.com-c14438?&style=for-the-badge&logo=Gmail&logoColor=white&link=mailto:anakevelyn432@gmail.com"></a>
+</p>
 
       
 
